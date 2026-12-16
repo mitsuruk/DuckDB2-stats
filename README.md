@@ -19,8 +19,9 @@ All 259 functions are verified by 266 integration tests and 486 Google Test auto
 
 > **DuckDB 1.5**: this repository targets DuckDB v2.0.1. For DuckDB v1.5.6 use
 > [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats), from which this
-> repository was derived; it is frozen, as DuckDB 1.5 reaches its end of life in
-> spring 2027. The extension name and the SQL functions are the same in both.
+> repository was derived; it will be frozen, as DuckDB 1.5 reaches its end of
+> life in spring 2027. The extension name and the SQL functions are the same in
+> both.
 
 ### Key Features
 
@@ -303,7 +304,7 @@ DuckDB2-stats is part of the **statcpp family**:
 | UNIX CLI | [statcppCLI](https://github.com/mitsuruk/statcppCLI) | Command-line tool for UNIX pipelines |
 | SQL (SQLite3) | [sqlite3-stats](https://github.com/mitsuruk/sqlite3-stats) | SQLite3 loadable extension (258 functions) |
 | SQL (DuckDB 2.x) | **DuckDB2-stats** (this repository) | DuckDB v2.0.1 loadable extension (259 functions) |
-| SQL (DuckDB 1.5) | [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats) | The same extension for DuckDB v1.5.6 (frozen) |
+| SQL (DuckDB 1.5) | [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats) | The same extension for DuckDB v1.5.6 (to be frozen) |
 
 **Compatible statcpp version**: v0.8.1
 

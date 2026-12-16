@@ -8,7 +8,7 @@ DuckDB2-stats の変更履歴を記録する。
 
 ### DuckDB 2.0.1 への移植(DuckDB2-stats)
 
-DuckDB2-stats は DuckDB-stats e8007a1(DuckDB v1.5.6、凍結)から始まる。この節より後の項目は
+DuckDB2-stats は DuckDB-stats e8007a1(DuckDB v1.5.6、凍結予定)から始まる。この節より後の項目は
 DuckDB-stats の履歴である。拡張名(`duckdb_stats`)と 259 個の SQL 関数はすべて変わらず、
 違うのは DuckDB のバージョンだけである。
 

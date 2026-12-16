@@ -8,10 +8,10 @@ This project follows [Semantic Versioning](https://semver.org/).
 
 ### DuckDB 2.0.1 port (DuckDB2-stats)
 
-DuckDB2-stats starts from DuckDB-stats e8007a1 (DuckDB v1.5.6), which is frozen.
-The entries after this section are the history of DuckDB-stats. The extension
-name (`duckdb_stats`) and all 259 SQL functions are unchanged; only the DuckDB
-version differs.
+DuckDB2-stats starts from DuckDB-stats e8007a1 (DuckDB v1.5.6), which will be
+frozen. The entries after this section are the history of DuckDB-stats. The
+extension name (`duckdb_stats`) and all 259 SQL functions are unchanged; only
+the DuckDB version differs.
 
 - **DuckDB v1.5.6 -> v2.0.1** (`DUCKDB_VERSION` in `cmake/DuckDB_C_CPP.cmake`).
   The code uses the DuckDB 2.x API only, without a compatibility layer for 1.5.

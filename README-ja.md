@@ -20,7 +20,7 @@ DuckDB2-stats は、SQL から直接呼び出せる 259 個の統計関数を提
 > **DuckDB 1.5 について**: このリポジトリは DuckDB v2.0.1 を対象にしています。DuckDB v1.5.6 では、
 > このリポジトリの元になった
 > [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats) を使ってください。
-> DuckDB 1.5 は 2027 年春にサポートが終わるため、DuckDB-stats は凍結しています。拡張名と SQL 関数は両者で同じです。
+> DuckDB 1.5 は 2027 年春にサポートが終わるため、DuckDB-stats は凍結予定です。拡張名と SQL 関数は両者で同じです。
 
 ### 主な特徴
 
@@ -302,7 +302,7 @@ DuckDB2-stats は **statcpp ファミリー** の一部です。用途に応じ�
 | UNIX CLI | [statcppCLI](https://github.com/mitsuruk/statcppCLI) | UNIX パイプライン向けコマンドラインツール |
 | SQL (SQLite3) | [sqlite3-stats](https://github.com/mitsuruk/sqlite3-stats) | SQLite3 ロード可能な拡張機能 (258 関数) |
 | SQL (DuckDB 2.x) | **DuckDB2-stats** (このリポジトリ) | DuckDB v2.0.1 用 (259 関数) |
-| SQL (DuckDB 1.5) | [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats) | DuckDB v1.5.6 用の同じ拡張機能 (凍結) |
+| SQL (DuckDB 1.5) | [DuckDB-stats](https://github.com/mitsuruk/DuckDB-stats) | DuckDB v1.5.6 用の同じ拡張機能 (凍結予定) |
 
 **対応 statcpp バージョン**: v0.8.1
 
